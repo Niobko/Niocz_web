@@ -559,6 +559,23 @@
         "label": "Funkční",
         "color": "green"
       }
+    },
+    "reshine": {
+      "name": "Reshine",
+      "appId": "4253570",
+      "supportedVersion": "B 26976401",
+      "verifiedBuildId": "26976401",
+      "currentBuildId": "26976401",
+      "lastSteamUpdate": "2026-11-27T15:16:06.000Z",
+      "manualStatus": "functional",
+      "override": null,
+      "translationVersion": "v0.1",
+      "translationUpdatedAt": "2026-11-28",
+      "displayStatus": {
+        "key": "functional",
+        "label": "Funkční",
+        "color": "green"
+      }
     }
   }
 }

@@ -109,6 +109,7 @@ const gameStatusDefinitions = {
 // Safe embedded fallback for local file previews and temporary API/JSON outages.
 // The Netlify endpoint and data/game-status.json remain the primary sources.
 const fallbackGameStatuses = Object.freeze({
+  reshine: {"name":"Reshine","appId":"4253570","supportedVersion":"B 26976401","verifiedBuildId":"26976401","currentBuildId":"26976401","lastSteamUpdate":"2026-11-27T15:16:06.000Z","manualStatus":"functional","override":null,"translationVersion":"v0.1","translationUpdatedAt":"2026-11-28"},
   'cooking-simulator-2': {"name":"Cooking Simulator 2: Better Together","appId":"2455360","supportedVersion":"v1.23.1f72f80","verifiedBuildId":null,"currentBuildId":null,"lastSteamUpdate":null,"manualStatus":"functional","override":null,"translationVersion":"v1.0","translationUpdatedAt":"2026-11-16"},
   inzoi: {"name":"inZOI","appId":"2456740","supportedVersion":"0.10.4","verifiedBuildId":"25336085","currentBuildId":"25336085","lastSteamUpdate":"2026-09-16T06:00:09.000Z","manualStatus":"functional","override":null,"translationVersion":"v1.0","translationUpdatedAt":"2026-10-04"},
   'scrap-mechanic': { name: 'Scrap Mechanic', appId: '387990', supportedVersion: 'v1.0.5', verifiedBuildId: '25229539', currentBuildId: '25229539', lastSteamUpdate: '2026-09-10T13:56:43.000Z', manualStatus: 'functional', override: null },
