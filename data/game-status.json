@@ -576,6 +576,23 @@
         "label": "Funkční",
         "color": "green"
       }
+    },
+    "stranded-alien-dawn": {
+      "name": "Stranded: Alien Dawn",
+      "appId": "1324130",
+      "supportedVersion": "V 1.23.250612",
+      "verifiedBuildId": "18840735",
+      "currentBuildId": "18840735",
+      "lastSteamUpdate": "2025-08-27T12:59:27.000Z",
+      "manualStatus": "functional",
+      "override": null,
+      "translationVersion": "v0.1",
+      "translationUpdatedAt": "2026-11-28",
+      "displayStatus": {
+        "key": "functional",
+        "label": "Funkční",
+        "color": "green"
+      }
     }
   }
 }

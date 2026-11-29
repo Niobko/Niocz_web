@@ -1,0 +1,6 @@
+.catalog-search{display:grid;gap:.5rem;max-width:36rem;margin:0 0 2rem}
+.catalog-search[hidden],.translation-card[hidden]{display:none}
+.catalog-search label{font-weight:700}
+.catalog-search input{width:100%;min-width:0;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;font-size:1rem}
+.catalog-search input:focus-visible{outline:2px solid var(--blue-light);outline-offset:3px}
+.catalog-search p{margin:0;color:var(--muted);font-size:.9rem}

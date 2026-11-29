@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="image.css"><link rel="stylesheet" href="community.css"><link rel="stylesheet" href="voting.css">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="config.js" defer></script><script src="script.js" defer></script>
   <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <link rel="stylesheet" href="catalog-search.css">
+  <script src="catalog-search.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Přejít na obsah</a>
@@ -47,7 +49,23 @@
     <section id="preklady" class="section translations-page">
       <div class="container">
         <div class="section-heading reveal"><p class="eyebrow">Dostupné překlady</p><h1>Hrajte česky.</h1><p>Komunitní češtiny ke stažení – české překlady označované také jako CZ nebo cestina.</p></div>
+        <div class="catalog-search" data-catalog-search-box hidden>
+          <label for="catalog-search">Vyhledat hru</label>
+          <input id="catalog-search" type="search" placeholder="Název hry…" data-catalog-search aria-controls="projekty" aria-describedby="catalog-search-result">
+          <p id="catalog-search-result" data-catalog-search-result role="status" aria-live="polite"></p>
+        </div>
         <div id="projekty" class="translation-card-grid">
+          <article class="translation-card reveal">
+            <a class="translation-card-link" href="stranded-alien-dawn.html" aria-label="Stranded: Alien Dawn čeština – detail překladu"></a>
+            <div class="translation-card-cover"><img src="assets/Stranded%20Alien%20Dawn/Rim_hl.jpg" alt="Hlavní obrázek hry Stranded: Alien Dawn" loading="lazy"></div>
+            <div class="translation-card-body">
+              <h2>Stranded: Alien Dawn</h2>
+              <p>Budujte kolonii a veďte skupinu trosečníků v boji o přežití na mimozemské planetě.</p>
+              <span class="status game-status" data-game-status="stranded-alien-dawn" data-status-state="functional"><i></i><span data-game-status-label>Funkční</span></span>
+              <small class="game-version">Verze češtiny v0.1 · hra V 1.23.250612<br>Aktualizováno: <time datetime="2026-11-28">28. 11. 2026</time></small>
+              <div class="translation-card-actions"><a class="button button-secondary" href="stranded-alien-dawn.html" aria-label="Detail: Stranded: Alien Dawn čeština">Detail</a><a class="button button-primary" href="stranded-alien-dawn.html#stazeni" aria-label="Stáhnout: Stranded: Alien Dawn čeština">Stáhnout <span aria-hidden="true">↓</span></a></div>
+            </div>
+          </article>
           <article class="translation-card reveal">
             <a class="translation-card-link" href="reshine.html" aria-label="Reshine čeština – detail překladu"></a>
             <div class="translation-card-cover"><img src="assets/Reshine/Reshine_hl.jpg" alt="Hlavní obrázek hry Reshine" loading="lazy"></div>
