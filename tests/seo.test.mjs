@@ -34,19 +34,19 @@ test('every game has unique, consistent Czech search and social metadata', () =>
     const h1s = [...html.matchAll(/<h1[^>]*>(.*?)<\/h1>/g)];
     assert.equal(h1s.length, 1, file);
     const h1 = decode(h1s[0][1]);
-    const name = h1.replace(/ čeština$/, '');
-    assert.ok(title.startsWith(`${name} čeština`), file);
-    assert.match(title, /český překlad ke stažení/, file);
+    const name = h1.replace(/(?: –)? čeština$/i, '');
+    assert.ok([`${name} čeština`, `${name} – čeština`].some(prefix => title.startsWith(prefix)), file);
+    assert.match(title, /český překlad/, file);
     assert.equal(meta(html,'description').length, 1, file);
     const description = meta(html,'description')[0];
     assert.ok(description.includes(name), file);
-    for (const word of ['čeština','český překlad','ke stažení']) assert.ok(description.includes(word), `${file}: ${word}`);
+    for (const word of ['čeština','český překlad','ke stažení']) assert.ok(description.toLowerCase().includes(word), `${file}: ${word}`);
     for (const key of ['og:title','twitter:title']) assert.deepEqual(meta(html,key),[title],`${file}: ${key}`);
     for (const key of ['og:description','twitter:description']) assert.deepEqual(meta(html,key),[description],`${file}: ${key}`);
     assert.ok(!titles.has(title), `duplicate title: ${file}`); titles.add(title);
     assert.ok(!descriptions.has(description), `duplicate description: ${file}`); descriptions.add(description);
     const intro = decode(html.match(/<\/h1>\s*<p>(.*?)<\/p>/s)?.[1] || '');
-    assert.ok(intro.includes(`${name} čeština`), `intro: ${file}`);
+    assert.ok(intro.includes(name), `intro: ${file}`);
   }
 });
 

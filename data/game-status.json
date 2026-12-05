@@ -593,6 +593,23 @@
         "label": "Funkční",
         "color": "green"
       }
+    },
+    "soulstone-survivors": {
+      "name": "Soulstone Survivors",
+      "appId": "2066020",
+      "supportedVersion": "V 1.5.d2",
+      "verifiedBuildId": "23712095",
+      "currentBuildId": "23712095",
+      "lastSteamUpdate": "2026-06-13T01:28:36.000Z",
+      "manualStatus": "functional",
+      "override": null,
+      "translationVersion": "v0.1",
+      "translationUpdatedAt": "2026-12-05",
+      "displayStatus": {
+        "key": "functional",
+        "label": "Funkční",
+        "color": "green"
+      }
     }
   }
 }

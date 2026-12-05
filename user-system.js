@@ -17,6 +17,7 @@
   let isAdmin = false;
 
   const catalog = Object.freeze({
+    'soulstone-survivors': { name: 'Soulstone Survivors', page: 'soulstone-survivors.html', image: 'assets/Soulstone%20Survivors/Soul_hl.webp' },
     'stranded-alien-dawn': { name: 'Stranded: Alien Dawn', page: 'stranded-alien-dawn.html', image: 'assets/Stranded%20Alien%20Dawn/Rim_hl.jpg' },
     reshine: { name: 'Reshine', page: 'reshine.html', image: 'assets/Reshine/Reshine_hl.jpg' },
     'cooking-simulator-2': { name: 'Cooking Simulator 2: Better Together', page: 'cooking-simulator-2.html', image: 'assets/Cooking%20Simulator%202/Cooking_hl.jpg' },

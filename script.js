@@ -109,6 +109,7 @@ const gameStatusDefinitions = {
 // Safe embedded fallback for local file previews and temporary API/JSON outages.
 // The Netlify endpoint and data/game-status.json remain the primary sources.
 const fallbackGameStatuses = Object.freeze({
+  'soulstone-survivors': {"name":"Soulstone Survivors","appId":"2066020","supportedVersion":"V 1.5.d2","verifiedBuildId":"23712095","currentBuildId":"23712095","lastSteamUpdate":"2026-06-13T01:28:36.000Z","manualStatus":"functional","override":null,"translationVersion":"v0.1","translationUpdatedAt":"2026-12-05"},
   'stranded-alien-dawn': {"name":"Stranded: Alien Dawn","appId":"1324130","supportedVersion":"V 1.23.250612","verifiedBuildId":"18840735","currentBuildId":"18840735","lastSteamUpdate":"2025-08-27T12:59:27.000Z","manualStatus":"functional","override":null,"translationVersion":"v0.1","translationUpdatedAt":"2026-11-28"},
   reshine: {"name":"Reshine","appId":"4253570","supportedVersion":"B 26976401","verifiedBuildId":"26976401","currentBuildId":"26976401","lastSteamUpdate":"2026-11-27T15:16:06.000Z","manualStatus":"functional","override":null,"translationVersion":"v0.1","translationUpdatedAt":"2026-11-28"},
   'cooking-simulator-2': {"name":"Cooking Simulator 2: Better Together","appId":"2455360","supportedVersion":"v1.23.1f72f80","verifiedBuildId":null,"currentBuildId":null,"lastSteamUpdate":null,"manualStatus":"functional","override":null,"translationVersion":"v1.0","translationUpdatedAt":"2026-11-16"},
